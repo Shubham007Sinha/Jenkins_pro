@@ -8,5 +8,8 @@ public class Main{
         System.out.println("I am In interview bolee to");
         System.out.println(new Date());
         System.out.println("Added one more file");
+
+        Student st = new Student();
+        st.sayHello();
     }
 }
